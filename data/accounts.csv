@@ -1,0 +1,6 @@
+account_id,user_id,plan_name,status,start_date,end_date
+101,1,pro,active,2024-01-01,
+102,2,free,active,2024-01-02,
+103,3,pro,active,2024-01-03,
+104,4,free,cancelled,2024-01-04,2024-02-01
+105,5,pro,active,2024-01-05,

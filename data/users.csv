@@ -1,0 +1,6 @@
+user_id,email,country,created_at
+1,alice@example.com,India,2024-01-01 10:00:00
+2,bob@example.com,USA,2024-01-02 11:00:00
+3,charlie@example.com,UK,2024-01-03 12:00:00
+4,david@example.com,India,2024-01-04 13:00:00
+5,emma@example.com,Canada,2024-01-05 14:00:00

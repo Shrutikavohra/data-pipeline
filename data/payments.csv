@@ -1,0 +1,6 @@
+payment_id,account_id,amount,currency,payment_date,payment_status
+1001,101,50,USD,2024-02-01,success
+1002,102,20,USD,2024-02-02,failed
+1003,103,70,USD,2024-02-03,success
+1004,104,30,USD,2024-02-04,success
+1005,105,90,USD,2024-02-05,failed
